@@ -1,0 +1,183 @@
+{
+  "status": "not deployed",
+  "note": "MOPSY is not deployed on X Layer mainnet yet: every MOPSY address and block is null until it is. The external addresses are live",
+  "chain": {
+    "name": "X Layer",
+    "chainId": 196,
+    "nativeCurrency": "OKB",
+    "rpc": "https://rpc.xlayer.tech",
+    "explorer": "https://www.oklink.com/xlayer"
+  },
+  "startBlock": null,
+  "contracts": {
+    "FairLaunchFactory": {
+      "address": null,
+      "deployBlock": null,
+      "abi": "abis/FairLaunchFactory.json"
+    },
+    "BondingCurve": {
+      "address": null,
+      "deployBlock": null,
+      "abi": "abis/BondingCurve.json"
+    },
+    "FairLaunchHook": {
+      "address": null,
+      "deployBlock": null,
+      "abi": "abis/FairLaunchHook.json"
+    },
+    "ProtocolLPLocker": {
+      "address": null,
+      "deployBlock": null,
+      "abi": "abis/ProtocolLPLocker.json"
+    },
+    "VestingVault": {
+      "address": null,
+      "deployBlock": null,
+      "abi": "abis/VestingVault.json"
+    },
+    "SocialFeeVault": {
+      "address": null,
+      "deployBlock": null,
+      "abi": "abis/SocialFeeVault.json"
+    },
+    "ProtocolFeeVault": {
+      "address": null,
+      "deployBlock": null,
+      "abi": "abis/ProtocolFeeVault.json"
+    },
+    "LaunchToken": {
+      "address": null,
+      "note": "One per launch, deployed by FairLaunchFactory; find them in Launched events",
+      "abi": "abis/LaunchToken.json"
+    },
+    "TokenLocker": {
+      "address": null,
+      "deployBlock": null,
+      "abi": "abis/TokenLocker.json",
+      "implementation": null,
+      "note": "Standalone token locks and vesting for any ERC-20. The implementation is created in the same transaction"
+    },
+    "TokenLock": {
+      "address": null,
+      "note": "One per lock, an EIP-1167 clone of TokenLocker.implementation(); find them in LockCreated events",
+      "abi": "abis/TokenLock.json"
+    }
+  },
+  "external": {
+    "WOKB": "0xe538905cf8410324e03A5A23C1c177a474D59b2b",
+    "PoolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+    "PositionManager": "0xcF1EAFC6928dC385A342E7C6491d371d2871458b",
+    "StateView": "0x76Fd297e2D437cd7f76d50F01AfE6160f86e9990",
+    "V4Quoter": "0x8928074CA1b241D8Ec02815881c1Af11E8bC5219",
+    "UniversalRouter": "0x1cd182C94fcF42277B80DBB9060F88024809E61E",
+    "Permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3"
+  },
+  "roles": {
+    "owner": null,
+    "guardian": null
+  },
+  "pool": {
+    "lpFeePips": 10000,
+    "tickSpacing": 200,
+    "hooks": null,
+    "quote": "WOKB"
+  },
+  "fees": {
+    "tradingFeeTiersBps": [
+      100,
+      200,
+      300,
+      500
+    ],
+    "protocolFeeBpsOfTrade": 40
+  },
+  "bonding": {
+    "supply": "1000000000000000000000000000",
+    "states": {
+      "1": "trading",
+      "2": "graduation pending",
+      "3": "graduated"
+    }
+  },
+  "v3": {
+    "status": "not deployed",
+    "note": "TOKEN/MOPSY launches, deployed after V2 and the MOPSY token",
+    "contracts": {
+      "FairLaunchFactoryV3": {
+        "address": null,
+        "status": "not deployed",
+        "abi": "abis/FairLaunchFactoryV3.json",
+        "note": "No owner. One quote, MOPSY, read from its hook"
+      },
+      "BondingCurveV3": {
+        "address": null,
+        "status": "not deployed",
+        "abi": "abis/BondingCurveV3.json"
+      },
+      "FairLaunchHookV3": {
+        "address": null,
+        "status": "not deployed",
+        "abi": "abis/FairLaunchHook.json",
+        "note": "The V2 FairLaunchHook code, deployed again with MOPSY as its quote; its wokb() getter returns MOPSY"
+      },
+      "SocialFeeVaultV3": {
+        "address": null,
+        "status": "not deployed",
+        "abi": "abis/SocialFeeVaultV3.json",
+        "note": "Pays MOPSY"
+      }
+    },
+    "newInstances": "V3 also deploys its own ProtocolLPLocker and VestingVault (V2 code and ABIs), and one LaunchToken per launch with rewardToken MOPSY",
+    "quote": {
+      "symbol": "MOPSY",
+      "address": null,
+      "decimals": 18
+    },
+    "shared": {
+      "ProtocolFeeVault": null,
+      "TokenLocker": null
+    },
+    "treasury": null,
+    "pool": {
+      "lpFeePips": 10000,
+      "tickSpacing": 200,
+      "hooks": null,
+      "quote": "MOPSY",
+      "lpFeeRecipient": null
+    },
+    "fees": {
+      "tradingFeeTiersBps": [
+        100,
+        200,
+        300,
+        500
+      ],
+      "protocolFeeBpsOfTrade": 40
+    },
+    "bonding": {
+      "supply": "1000000000000000000000000000",
+      "startMcap": "10000000000000000000000000",
+      "graduationMcap": "50/3 of startMcap, about 166.7M MOPSY",
+      "raisedAtGraduation": "about 32.8M MOPSY, locked in the pool"
+    },
+    "directPresetsMcap": [
+      "10000000000000000000000000",
+      "30000000000000000000000000",
+      "100000000000000000000000000"
+    ],
+    "social": {
+      "windowFloor": "5000000000000000000000000",
+      "windowBps": 2000,
+      "window": "rolling 24 hours"
+    },
+    "route": {
+      "note": "OKB reaches V3 pools only through the MOPSY/WOKB pool, then the TOKEN/MOPSY pool",
+      "mopsyWokbPool": {
+        "currencies": "MOPSY and WOKB, sorted by address",
+        "fee": 10000,
+        "tickSpacing": 200,
+        "hooks": null
+      }
+    }
+  }
+}
