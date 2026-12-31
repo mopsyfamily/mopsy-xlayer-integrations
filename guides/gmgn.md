@@ -139,7 +139,7 @@ as `[label, url]` pairs, `d` description, `i` image as `[cid, mime, sha256]`, `g
 | Name | MOPSY (suggested platform ids `mopsy` for curve launches, `mopsy_v4` for v4 pools) |
 | Website | https://mopsy.family |
 | Token page | `https://mopsy.family/token/<address>` |
-| X | https://x.com/mopsyfamily |
+| X | https://x.com/usemopsy |
 | Telegram | https://t.me/mopsyfamily |
 | GitHub | https://github.com/mopsyfamily |
 
