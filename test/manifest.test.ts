@@ -60,11 +60,18 @@ test("V3 is not deployed: no address, every contract marked so", () => {
   assert.equal(deployment.v3.shared.ProtocolFeeVault, deployment.contracts.ProtocolFeeVault.address);
 });
 
-test("a manifest marked not deployed holds no MOPSY address", () => {
-  if (deployment.status !== "not deployed") return;
-  const { external, ...ours } = deployment;
-  assert.deepEqual(addresses(ours), []);
-  assert.equal(addresses(external).length, 7);
+test("V2 is live: every fixed contract has an address, a deploy block and a code hash", () => {
+  assert.equal(deployment.status, "live");
+  const { LaunchToken, TokenLock, ...fixed } = deployment.contracts; // one per launch, one per lock
+  assert.deepEqual([LaunchToken.address, TokenLock.address], [null, null]);
+  assert.equal(Object.keys(fixed).length, 8);
+  for (const [name, c] of Object.entries<{ address: string; deployBlock: number; codehash: string }>(fixed)) {
+    assert.match(c.address, /^0x[0-9a-fA-F]{40}$/, name);
+    assert.ok(c.deployBlock >= deployment.startBlock, name);
+    assert.match(c.codehash, /^0x[0-9a-f]{64}$/, name);
+  }
+  assert.equal(deployment.pool.hooks, deployment.contracts.FairLaunchHook.address);
+  assert.equal(addresses(deployment.external).length, 7);
 });
 
 test("V3 events share V2's topics, so indexers must filter by emitter", () => {

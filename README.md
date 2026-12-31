@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mopsy.family"><img src="assets/banner.png" width="100%" alt="MOPSY Integrations: ABIs, addresses, events and guides for MOPSY V2 on X Layer"></a>
+  <a href="https://mopsy.family"><img src="assets/banner.png" width="100%" alt="MOPSY Integrations: addresses, ABIs and event topics for building on MOPSY, X Layer"></a>
 </p>
 
 <p align="center">
@@ -16,17 +16,14 @@
 
 <p align="center">
   <a href="https://github.com/mopsyfamily/mopsy-xlayer-integrations/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/mopsyfamily/mopsy-xlayer-integrations/ci.yml?branch=main&style=flat-square&label=CI&labelColor=111113&color=3b3f46"></a>
-  <img alt="X Layer chain 196" src="https://img.shields.io/badge/X%20Layer-chain%20196-3b3f46?style=flat-square&labelColor=111113">
+  <a href="https://www.oklink.com/xlayer/address/0xCb578a03efE1375479D75373a4fd9637dBaBb50B"><img alt="X Layer: mainnet 196" src="https://img.shields.io/badge/X%20Layer-mainnet%20196-3b3f46?style=flat-square&labelColor=111113"></a>
 </p>
 
 Everything a third party needs to integrate the MOPSY V2 launchpad on X Layer (chain 196): the ABIs,
 the contract addresses, every event topic, guides for trackers, aggregators, bots and apps, and runnable examples.
 
-**MOPSY is not deployed on X Layer mainnet yet.** Every MOPSY address here is `null` until it is. The ABIs, events and
-constants are those of the contracts that will be deployed, and the Uniswap v4, WOKB and Permit2 addresses are live.
-
-CI checks the manifest against mainnet on every push: today, that the external contracts are there and wired to one
-PoolManager; after deployment also every MOPSY address, its deploy block and code hash, and the factory's wiring.
+**MOPSY V2 is live on X Layer mainnet since 2026-12-31.** CI checks the manifest against the chain on every push: every
+address, its deploy block and code hash, the factory's wiring, the roles, and that every view function in the ABIs answers.
 
 ## Contents
 
@@ -43,19 +40,21 @@ PoolManager; after deployment also every MOPSY address, its deploy block and cod
 
 | Contract | Address | |
 |---|---|---|
-| FairLaunchFactory | not deployed yet | Launch registry; both launch modes |
-| BondingCurve | not deployed yet | Curve trading until graduation |
-| FairLaunchHook | not deployed yet | Uniswap v4 hook: trading fees |
-| ProtocolLPLocker | not deployed yet | Holds every LP position, forever |
-| VestingVault | not deployed yet | Creator token locks |
-| SocialFeeVault | not deployed yet | Fees owed to GitHub accounts |
-| ProtocolFeeVault | not deployed yet | Forwards the protocol's fee share |
+| FairLaunchFactory | [`0xCb578a03efE1375479D75373a4fd9637dBaBb50B`](https://www.oklink.com/xlayer/address/0xCb578a03efE1375479D75373a4fd9637dBaBb50B) | Launch registry; both launch modes |
+| BondingCurve | [`0x761e4AE29C894BEfa367026C733e9e91B3EEcdcB`](https://www.oklink.com/xlayer/address/0x761e4AE29C894BEfa367026C733e9e91B3EEcdcB) | Curve trading until graduation |
+| FairLaunchHook | [`0x3241C0f699de31C4d1537bc9D1d2B57e1b5de0Cc`](https://www.oklink.com/xlayer/address/0x3241C0f699de31C4d1537bc9D1d2B57e1b5de0Cc) | Uniswap v4 hook: trading fees |
+| ProtocolLPLocker | [`0xFA58b110363fAE2fc6632c97C2d5878d97BC8d62`](https://www.oklink.com/xlayer/address/0xFA58b110363fAE2fc6632c97C2d5878d97BC8d62) | Holds every LP position, forever |
+| VestingVault | [`0x47Be29D80b28D451cb6ACe3828DF4dB94e9245F6`](https://www.oklink.com/xlayer/address/0x47Be29D80b28D451cb6ACe3828DF4dB94e9245F6) | Creator token locks |
+| SocialFeeVault | [`0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7`](https://www.oklink.com/xlayer/address/0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7) | Fees owed to GitHub accounts |
+| ProtocolFeeVault | [`0x814E8170dADE0C76a9D47a31EFFe47687Dc5cE6a`](https://www.oklink.com/xlayer/address/0x814E8170dADE0C76a9D47a31EFFe47687Dc5cE6a) | Forwards the protocol's fee share |
 | LaunchToken | one per launch | Fixed-supply ERC-20 with holder rewards; addresses come from `Launched` events |
-| TokenLocker | not deployed yet | Standalone locks and vesting for any ERC-20 |
+| TokenLocker | [`0x0553779B1A993e20b81d8B1a3360d84D305Ce41F`](https://www.oklink.com/xlayer/address/0x0553779B1A993e20b81d8B1a3360d84D305Ce41F) | Standalone locks and vesting for any ERC-20 |
 | TokenLock | one per lock | EIP-1167 clone of `TokenLocker.implementation()` holding one lock; addresses come from `LockCreated` events |
 
-Launches are quoted in WOKB `0xe538905cf8410324e03A5A23C1c177a474D59b2b`. Start indexing at
-`startBlock` in [`deployment.json`](deployment.json).
+Launches are quoted in WOKB [`0xe538905cf8410324e03A5A23C1c177a474D59b2b`](https://www.oklink.com/xlayer/address/0xe538905cf8410324e03A5A23C1c177a474D59b2b).
+Start indexing at block 79938932, `startBlock` in [`deployment.json`](deployment.json).
+
+There is no official MOPSY token on X Layer yet. Its address will be published in these repositories and on mopsy.family first; treat any other token using the name as unofficial.
 
 **V3 (TOKEN/MOPSY pairs) is not deployed yet.** Its ABIs, event topics and constants are in `abis/`, `events.json`
 and the `v3` section of `deployment.json`, with every address `null`. See [MOPSY pairs](guides/mopsy-pairs.md).
@@ -75,15 +74,15 @@ and the `v3` section of `deployment.json`, with every address `null`. See [MOPSY
 ```sh
 npm ci
 node examples/identify.ts <token address>   # launch mode, fee split, bonding progress
-node examples/quote.ts <token address>   # a buy quote on the curve or in the pool
+node examples/quote.ts <token address>      # a buy quote on the curve or in the pool
 node examples/metadata.ts <token address>   # links and image from the launch transaction
-node examples/watch-trades.ts --follow                                  # every curve trade and pool swap
+node examples/watch-trades.ts --follow       # every curve trade and pool swap
 ```
 
 They use viem and the files in this repository only. Node 22.18 or newer runs them directly. For a typed library,
-use [mopsy-sdk](https://github.com/mopsyfamily/mopsy-xlayer-sdk).
+use [mopsy-xlayer-sdk](https://github.com/mopsyfamily/mopsy-xlayer-sdk).
 
-Until MOPSY is deployed they stop with a message saying so; `MOPSY_DEPLOYMENT=<manifest file>` points them at a fork.
+`MOPSY_DEPLOYMENT=<manifest file>` points them at a fork.
 
 ## Tests
 
@@ -97,10 +96,10 @@ npm run test:live   # read-only against mainnet: code, deploy blocks, code hashe
 | Repository | |
 |---|---|
 | [mopsy-xlayer](https://github.com/mopsyfamily/mopsy-xlayer) | Contracts, the mopsy.family app, keeper |
-| [mopsy-sdk](https://github.com/mopsyfamily/mopsy-xlayer-sdk) | TypeScript SDK |
-| [mopsy-indexer](https://github.com/mopsyfamily/mopsy-xlayer-indexer) | Event indexer with SQLite and a small HTTP API |
-| **mopsy-integrations** | This repository |
-| [mopsy-docs](https://github.com/mopsyfamily/mopsy-xlayer-docs) | Documentation for creators, traders and developers |
+| [mopsy-xlayer-sdk](https://github.com/mopsyfamily/mopsy-xlayer-sdk) | TypeScript SDK |
+| [mopsy-xlayer-indexer](https://github.com/mopsyfamily/mopsy-xlayer-indexer) | Event indexer with SQLite and a small HTTP API |
+| **mopsy-xlayer-integrations** | This repository |
+| [mopsy-xlayer-docs](https://github.com/mopsyfamily/mopsy-xlayer-docs) | Documentation for creators, traders and developers |
 
 ## License
 

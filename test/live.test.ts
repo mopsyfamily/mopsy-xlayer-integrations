@@ -1,5 +1,4 @@
-// Read-only, against X Layer mainnet: the manifest describes the contracts that are actually there. MOPSY's own are checked
-// once their addresses are filled in.
+// Read-only, against X Layer mainnet: the manifest describes the contracts that are actually there.
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
@@ -9,11 +8,10 @@ const read = (p: string) => JSON.parse(readFileSync(new URL(`../${p}`, import.me
 const deployment = read("deployment.json");
 const client = createPublicClient({ transport: http(process.env.XLAYER_RPC_URL ?? deployment.chain.rpc, { retryCount: 5 }) });
 const deployed = Object.entries<{ address: Address | null; abi: string; deployBlock?: number; codehash?: string }>(deployment.contracts).filter(([, c]) => c.address);
-const skip = deployment.status === "not deployed" && "MOPSY is not deployed on X Layer yet";
 
 test("chain id", async () => assert.equal(await client.getChainId(), deployment.chain.chainId));
 
-test("every contract has code, created in its deploy block, with the recorded code hash", { skip }, async () => {
+test("every contract has code, created in its deploy block, with the recorded code hash", async () => {
   for (const [name, c] of deployed) {
     const code = await client.getCode({ address: c.address! });
     assert.ok(code && code.length > 2, `${name} has code`);
@@ -30,7 +28,7 @@ test("the Uniswap, WOKB and Permit2 addresses have code, and the periphery uses 
     assert.equal(await client.readContract({ address: deployment.external[name], abi, functionName: "poolManager" }), deployment.external.PoolManager, name);
 });
 
-test("the factory is wired to the manifest's contracts", { skip }, async () => {
+test("the factory is wired to the manifest's contracts", async () => {
   const f = { address: deployment.contracts.FairLaunchFactory.address as Address, abi: read("abis/FairLaunchFactory.json") as Abi };
   const expect: Record<string, string> = {
     hook: deployment.contracts.FairLaunchHook.address,
@@ -47,7 +45,17 @@ test("the factory is wired to the manifest's contracts", { skip }, async () => {
   assert.equal(await client.readContract({ ...f, functionName: "isQuoteAsset", args: [deployment.external.WOKB] }), true);
 });
 
-test("every no-argument view function in each ABI answers at its address", { skip }, async () => {
+test("the roles and the TokenLocker implementation are the recorded ones", async () => {
+  const at = async (contract: string, functionName: string) =>
+    getAddress((await client.readContract({ address: deployment.contracts[contract].address, abi: read(deployment.contracts[contract].abi), functionName })) as string);
+  assert.equal(await at("SocialFeeVault", "guardian"), deployment.roles.guardian);
+  assert.equal(await at("ProtocolFeeVault", "treasury"), deployment.roles.treasury);
+  assert.equal(await at("ProtocolLPLocker", "feeRecipient"), deployment.roles.lpFeeRecipient);
+  assert.equal(await at("ProtocolLPLocker", "collector"), deployment.roles.lpCollector);
+  assert.equal(await at("TokenLocker", "implementation"), deployment.contracts.TokenLocker.implementation);
+});
+
+test("every no-argument view function in each ABI answers at its address", async () => {
   let calls = 0;
   for (const [name, c] of deployed) {
     const abi = read(c.abi) as Abi;

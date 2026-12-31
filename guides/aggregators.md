@@ -1,7 +1,7 @@
 # DEX aggregators and routers
 
-> **MOPSY is not deployed on X Layer mainnet yet.** [`deployment.json`](../deployment.json) has every address once it is; until
-> then each MOPSY address there is `null`. The Uniswap v4 and WOKB addresses below are live.
+> MOPSY V2 is live on X Layer mainnet (chain 196). FairLaunchFactory: [`0xCb578a03efE1375479D75373a4fd9637dBaBb50B`](https://www.oklink.com/xlayer/address/0xCb578a03efE1375479D75373a4fd9637dBaBb50B).
+> Every address is in [`deployment.json`](../deployment.json).
 
 MOPSY tokens trade in two places. Before graduation, a bonding launch trades only on the MOPSY bonding curve. A
 graduated launch, and every Direct launch, trades in a Uniswap v4 pool with the MOPSY hook. This guide covers what a
@@ -81,5 +81,5 @@ from rewards.
 ## See also
 
 - [`examples/quote.ts`](../examples/quote.ts): curve and V4Quoter quotes.
-- [mopsy-sdk](https://github.com/mopsyfamily/mopsy-xlayer-sdk): `quoteBuy`, `quoteSell` and Universal Router calldata,
+- [mopsy-xlayer-sdk](https://github.com/mopsyfamily/mopsy-xlayer-sdk): `quoteBuy`, `quoteSell` and Universal Router calldata,
   tested against mainnet.

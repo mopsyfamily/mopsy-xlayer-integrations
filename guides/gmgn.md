@@ -1,7 +1,7 @@
 # GMGN and token trackers
 
-> **MOPSY is not deployed on X Layer mainnet yet.** [`deployment.json`](../deployment.json) has every address once it is; until
-> then each MOPSY address there is `null`. The Uniswap v4 and WOKB addresses below are live.
+> MOPSY V2 is live on X Layer mainnet (chain 196). FairLaunchFactory: [`0xCb578a03efE1375479D75373a4fd9637dBaBb50B`](https://www.oklink.com/xlayer/address/0xCb578a03efE1375479D75373a4fd9637dBaBb50B).
+> Every address is in [`deployment.json`](../deployment.json).
 
 How a token tracker such as GMGN can index MOPSY launches: identify them, follow bonding progress and graduation,
 show trades and charts on the curve and in the pool, and display fees correctly.
@@ -21,15 +21,15 @@ verifiable on chain.
 
 ## Contracts (X Layer 196)
 
-| Contract | Address | Source |
+| Contract | Address | Deploy block |
 |---|---|---|
-| FairLaunchFactory (launch registry) | not deployed yet | |
-| BondingCurve (curve trading) | not deployed yet | |
-| FairLaunchHook (Uniswap v4 hook, fees) | not deployed yet | |
-| ProtocolLPLocker (holds every LP position) | not deployed yet | |
-| SocialFeeVault (fees owed to GitHub accounts) | not deployed yet | |
-| VestingVault (creator token locks) | not deployed yet | |
-| Quote asset WOKB | `0xe538905cf8410324e03A5A23C1c177a474D59b2b` | |
+| FairLaunchFactory (launch registry) | [`0xCb578a03efE1375479D75373a4fd9637dBaBb50B`](https://www.oklink.com/xlayer/address/0xCb578a03efE1375479D75373a4fd9637dBaBb50B) | 79938944 |
+| BondingCurve (curve trading) | [`0x761e4AE29C894BEfa367026C733e9e91B3EEcdcB`](https://www.oklink.com/xlayer/address/0x761e4AE29C894BEfa367026C733e9e91B3EEcdcB) | 79938944 |
+| FairLaunchHook (Uniswap v4 hook, fees) | [`0x3241C0f699de31C4d1537bc9D1d2B57e1b5de0Cc`](https://www.oklink.com/xlayer/address/0x3241C0f699de31C4d1537bc9D1d2B57e1b5de0Cc) | 79938941 |
+| ProtocolLPLocker (holds every LP position) | [`0xFA58b110363fAE2fc6632c97C2d5878d97BC8d62`](https://www.oklink.com/xlayer/address/0xFA58b110363fAE2fc6632c97C2d5878d97BC8d62) | 79938944 |
+| SocialFeeVault (fees owed to GitHub accounts) | [`0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7`](https://www.oklink.com/xlayer/address/0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7) | 79938936 |
+| VestingVault (creator token locks) | [`0x47Be29D80b28D451cb6ACe3828DF4dB94e9245F6`](https://www.oklink.com/xlayer/address/0x47Be29D80b28D451cb6ACe3828DF4dB94e9245F6) | 79938944 |
+| Quote asset WOKB | [`0xe538905cf8410324e03A5A23C1c177a474D59b2b`](https://www.oklink.com/xlayer/address/0xe538905cf8410324e03A5A23C1c177a474D59b2b) | |
 | Uniswap v4 PoolManager / PositionManager | `0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32` / `0xcF1EAFC6928dC385A342E7C6491d371d2871458b` | |
 
 Launch tokens are all deployed by the factory from one source (`LaunchToken`). ABIs are in [`abis/`](../abis).

@@ -1,7 +1,7 @@
 [
   {
     "contract": "FairLaunchFactory",
-    "emitter": null,
+    "emitter": "0xCb578a03efE1375479D75373a4fd9637dBaBb50B",
     "event": "BondingGraduated",
     "signature": "BondingGraduated(uint256,uint256,uint128,uint256,uint256)",
     "topic0": "0xbe88c251a93d215dadbfe3dec67d68cae453c6b9244e41a2b3125ca72de8ec1e",
@@ -15,7 +15,7 @@
   },
   {
     "contract": "FairLaunchFactory",
-    "emitter": null,
+    "emitter": "0xCb578a03efE1375479D75373a4fd9637dBaBb50B",
     "event": "InitialBuy",
     "signature": "InitialBuy(uint256,address,uint256,uint256,uint256,uint256,uint64)",
     "topic0": "0xb0545d543bd79fd58f77d6cc3a78e8ffb88163373adf5955f3c478bf068dba37",
@@ -31,7 +31,7 @@
   },
   {
     "contract": "FairLaunchFactory",
-    "emitter": null,
+    "emitter": "0xCb578a03efE1375479D75373a4fd9637dBaBb50B",
     "event": "Launched",
     "signature": "Launched(uint256,address,address,address,bytes32,uint256,uint256,uint256,int24,bool)",
     "topic0": "0x993dfa6bd8fd740bc503cca5803f79921c73612b55234898e77598617cdd8bc0",
@@ -50,7 +50,7 @@
   },
   {
     "contract": "FairLaunchFactory",
-    "emitter": null,
+    "emitter": "0xCb578a03efE1375479D75373a4fd9637dBaBb50B",
     "event": "OwnershipTransferred",
     "signature": "OwnershipTransferred(address,address)",
     "topic0": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
@@ -61,7 +61,7 @@
   },
   {
     "contract": "FairLaunchFactory",
-    "emitter": null,
+    "emitter": "0xCb578a03efE1375479D75373a4fd9637dBaBb50B",
     "event": "OwnershipTransferStarted",
     "signature": "OwnershipTransferStarted(address,address)",
     "topic0": "0x38d16b8cac22d99fc7c124b9cd0de2d3fa1faef420bfe791d8c362d765e22700",
@@ -72,7 +72,7 @@
   },
   {
     "contract": "FairLaunchFactory",
-    "emitter": null,
+    "emitter": "0xCb578a03efE1375479D75373a4fd9637dBaBb50B",
     "event": "QuoteAssetSet",
     "signature": "QuoteAssetSet(address,bool)",
     "topic0": "0xf57aedf3cb57ac9f01c3755ac9ff0dd03741561284ccb55e91bb6f3f45aed6f2",
@@ -83,7 +83,7 @@
   },
   {
     "contract": "FairLaunchFactory",
-    "emitter": null,
+    "emitter": "0xCb578a03efE1375479D75373a4fd9637dBaBb50B",
     "event": "RefStartMcapSet",
     "signature": "RefStartMcapSet(uint256)",
     "topic0": "0xcac518a56b6653734ff4cf38176339c20ef9af41b333d91b0192c1aa9bc8a968",
@@ -93,7 +93,7 @@
   },
   {
     "contract": "BondingCurve",
-    "emitter": null,
+    "emitter": "0x761e4AE29C894BEfa367026C733e9e91B3EEcdcB",
     "event": "Graduated",
     "signature": "Graduated(address,uint256,uint256,uint256)",
     "topic0": "0xcb64f2436060c9575db20c5dcf9cdc11657017ee5b0301949f531b3dd7da6b19",
@@ -106,7 +106,7 @@
   },
   {
     "contract": "BondingCurve",
-    "emitter": null,
+    "emitter": "0x761e4AE29C894BEfa367026C733e9e91B3EEcdcB",
     "event": "GraduationPending",
     "signature": "GraduationPending(address,bytes)",
     "topic0": "0xc2d491e543c4c0c651c4fc86e4fc3f6356409035dc3e6d8849d22b55f67eefcd",
@@ -117,7 +117,7 @@
   },
   {
     "contract": "BondingCurve",
-    "emitter": null,
+    "emitter": "0x761e4AE29C894BEfa367026C733e9e91B3EEcdcB",
     "event": "Opened",
     "signature": "Opened(address,uint256,uint256,uint256,(uint256,uint256,uint256))",
     "topic0": "0xe10cb8e1e97ea0c1e6894bbfdb8043f10ad88ddfd0ab6799e1c8da2a8d9c667c",
@@ -131,7 +131,7 @@
   },
   {
     "contract": "BondingCurve",
-    "emitter": null,
+    "emitter": "0x761e4AE29C894BEfa367026C733e9e91B3EEcdcB",
     "event": "Trade",
     "signature": "Trade(address,address,bool,uint256,uint256,uint256,uint256,uint256)",
     "topic0": "0x2c76e7a47fd53e2854856ac3f0a5f3ee40d15cfaa82266357ea9779c486ab9c3",
@@ -148,7 +148,7 @@
   },
   {
     "contract": "FairLaunchHook",
-    "emitter": null,
+    "emitter": "0x3241C0f699de31C4d1537bc9D1d2B57e1b5de0Cc",
     "event": "FeesDistributed",
     "signature": "FeesDistributed(bytes32,uint256,uint256,uint256)",
     "topic0": "0xf1784212d3b3139f8ab9a2337b0f155c0fdf0dee048156e8533c6a1d12bbd089",
@@ -161,7 +161,7 @@
   },
   {
     "contract": "FairLaunchHook",
-    "emitter": null,
+    "emitter": "0x3241C0f699de31C4d1537bc9D1d2B57e1b5de0Cc",
     "event": "FeeTaken",
     "signature": "FeeTaken(bytes32,bool,uint256,uint256)",
     "topic0": "0x6db99c89e7a1431b600f2a091622e384cb8d1dd77acd42d234af103d6d1a24a0",
@@ -174,7 +174,7 @@
   },
   {
     "contract": "FairLaunchHook",
-    "emitter": null,
+    "emitter": "0x3241C0f699de31C4d1537bc9D1d2B57e1b5de0Cc",
     "event": "PoolRegistered",
     "signature": "PoolRegistered(bytes32,address,address,uint16,uint16,uint16,uint16,address,address)",
     "topic0": "0xfadf264ce9dd882e008af45dba125bc7659bd49b88da6b0a80ffc2f40e8b1d7f",
@@ -192,7 +192,7 @@
   },
   {
     "contract": "FairLaunchHook",
-    "emitter": null,
+    "emitter": "0x3241C0f699de31C4d1537bc9D1d2B57e1b5de0Cc",
     "event": "ProtocolFeesSwept",
     "signature": "ProtocolFeesSwept(uint256)",
     "topic0": "0xce643ee5bef8191c8f9269e1432c7676cf8a386340a02d63fadc0a659d89c0c0",
@@ -202,7 +202,7 @@
   },
   {
     "contract": "ProtocolLPLocker",
-    "emitter": null,
+    "emitter": "0xFA58b110363fAE2fc6632c97C2d5878d97BC8d62",
     "event": "CollectorSet",
     "signature": "CollectorSet(address,address)",
     "topic0": "0x707b2aedc0fa214445e26d6b853e0d5bbc631a70144a4b3232b4af57b180303f",
@@ -213,7 +213,7 @@
   },
   {
     "contract": "ProtocolLPLocker",
-    "emitter": null,
+    "emitter": "0xFA58b110363fAE2fc6632c97C2d5878d97BC8d62",
     "event": "FeeRecipientSet",
     "signature": "FeeRecipientSet(address,address)",
     "topic0": "0x15d80a013f22151bc7246e3bc132e12828cde19de98870475e3fa70840152721",
@@ -224,7 +224,7 @@
   },
   {
     "contract": "ProtocolLPLocker",
-    "emitter": null,
+    "emitter": "0xFA58b110363fAE2fc6632c97C2d5878d97BC8d62",
     "event": "FeesCollected",
     "signature": "FeesCollected(uint256,address,address)",
     "topic0": "0x6903ec52d12ad49ddbccaf338b3a978351af7a7fd39d758aa024582c5be6f7db",
@@ -236,7 +236,7 @@
   },
   {
     "contract": "ProtocolLPLocker",
-    "emitter": null,
+    "emitter": "0xFA58b110363fAE2fc6632c97C2d5878d97BC8d62",
     "event": "OwnershipTransferred",
     "signature": "OwnershipTransferred(address,address)",
     "topic0": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
@@ -247,7 +247,7 @@
   },
   {
     "contract": "ProtocolLPLocker",
-    "emitter": null,
+    "emitter": "0xFA58b110363fAE2fc6632c97C2d5878d97BC8d62",
     "event": "OwnershipTransferStarted",
     "signature": "OwnershipTransferStarted(address,address)",
     "topic0": "0x38d16b8cac22d99fc7c124b9cd0de2d3fa1faef420bfe791d8c362d765e22700",
@@ -258,7 +258,7 @@
   },
   {
     "contract": "ProtocolLPLocker",
-    "emitter": null,
+    "emitter": "0xFA58b110363fAE2fc6632c97C2d5878d97BC8d62",
     "event": "PositionLocked",
     "signature": "PositionLocked(uint256,uint128)",
     "topic0": "0x3e540204caf423d52fb627bf81bfca8350e40e90cf19f65b6924740ac6d88e14",
@@ -269,7 +269,7 @@
   },
   {
     "contract": "VestingVault",
-    "emitter": null,
+    "emitter": "0x47Be29D80b28D451cb6ACe3828DF4dB94e9245F6",
     "event": "Released",
     "signature": "Released(uint256,address,uint256)",
     "topic0": "0x3bfce8de0db7450cc169b94323c210e69a36c6a4a58c9f5d96bec4973adce392",
@@ -281,7 +281,7 @@
   },
   {
     "contract": "VestingVault",
-    "emitter": null,
+    "emitter": "0x47Be29D80b28D451cb6ACe3828DF4dB94e9245F6",
     "event": "ScheduleCreated",
     "signature": "ScheduleCreated(uint256,address,address,uint256,uint64,uint64)",
     "topic0": "0x7d6009e51ba0add6576385d2e26087c56d365b0ca9b563e7a1111b6fd712dfde",
@@ -296,7 +296,7 @@
   },
   {
     "contract": "SocialFeeVault",
-    "emitter": null,
+    "emitter": "0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7",
     "event": "AttesterCancelled",
     "signature": "AttesterCancelled(address,address)",
     "topic0": "0x38b2ccd978ca2810c28a8e5fa3f31cb153d4d71215f799ed89560c03b0cd2c86",
@@ -307,7 +307,7 @@
   },
   {
     "contract": "SocialFeeVault",
-    "emitter": null,
+    "emitter": "0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7",
     "event": "AttesterProposed",
     "signature": "AttesterProposed(address,uint256)",
     "topic0": "0xb354dcd90d1e67897774eb56a0ad39e71218ed1a2d975f4d77d43784e6cbe550",
@@ -318,7 +318,7 @@
   },
   {
     "contract": "SocialFeeVault",
-    "emitter": null,
+    "emitter": "0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7",
     "event": "AttesterSet",
     "signature": "AttesterSet(address,address)",
     "topic0": "0xe85ff8d160cb125de0d1f5f6f9d5e7c07c7a872d7d76bd41e3f7073c8da6a22f",
@@ -329,7 +329,7 @@
   },
   {
     "contract": "SocialFeeVault",
-    "emitter": null,
+    "emitter": "0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7",
     "event": "Bound",
     "signature": "Bound(bytes32,bytes32,uint8,uint64)",
     "topic0": "0x1bb1c16c8fdacbac4e2ad6919fe0bb758563627b21950544857ce3cf032eff2f",
@@ -342,7 +342,7 @@
   },
   {
     "contract": "SocialFeeVault",
-    "emitter": null,
+    "emitter": "0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7",
     "event": "Claimed",
     "signature": "Claimed(bytes32,address,uint256,uint64)",
     "topic0": "0x559bf6a4e8eeb64aebb0e5c67db63381ab6098bd5247d7e9026e3589fec72d57",
@@ -355,7 +355,7 @@
   },
   {
     "contract": "SocialFeeVault",
-    "emitter": null,
+    "emitter": "0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7",
     "event": "ClaimsPausedSet",
     "signature": "ClaimsPausedSet(bool)",
     "topic0": "0xd6bb8af017cd91b724e3c1e88d84f98f820154f613206a0e1d75edd3dc53120f",
@@ -365,7 +365,7 @@
   },
   {
     "contract": "SocialFeeVault",
-    "emitter": null,
+    "emitter": "0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7",
     "event": "Credited",
     "signature": "Credited(bytes32,bytes32,uint256)",
     "topic0": "0xdd6e458953340009f4f714edd1a01e80a31dd7e1645f1df1898f85845e59d8fd",
@@ -377,7 +377,7 @@
   },
   {
     "contract": "SocialFeeVault",
-    "emitter": null,
+    "emitter": "0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7",
     "event": "EIP712DomainChanged",
     "signature": "EIP712DomainChanged()",
     "topic0": "0x0a6387c9ea3628b88a633bb4f3b151770f70085117a15f9bf3787cda53f13d31",
@@ -385,7 +385,7 @@
   },
   {
     "contract": "SocialFeeVault",
-    "emitter": null,
+    "emitter": "0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7",
     "event": "GuardianSet",
     "signature": "GuardianSet(address,address)",
     "topic0": "0xc3ce29e3ab42e524b6f6f1b4d3674898d503ee3577a64ac87b555904ebc14138",
@@ -396,7 +396,7 @@
   },
   {
     "contract": "SocialFeeVault",
-    "emitter": null,
+    "emitter": "0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7",
     "event": "OwnershipTransferred",
     "signature": "OwnershipTransferred(address,address)",
     "topic0": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
@@ -407,7 +407,7 @@
   },
   {
     "contract": "SocialFeeVault",
-    "emitter": null,
+    "emitter": "0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7",
     "event": "OwnershipTransferStarted",
     "signature": "OwnershipTransferStarted(address,address)",
     "topic0": "0x38d16b8cac22d99fc7c124b9cd0de2d3fa1faef420bfe791d8c362d765e22700",
@@ -418,7 +418,7 @@
   },
   {
     "contract": "ProtocolFeeVault",
-    "emitter": null,
+    "emitter": "0x814E8170dADE0C76a9D47a31EFFe47687Dc5cE6a",
     "event": "Forwarded",
     "signature": "Forwarded(address,uint256,uint256)",
     "topic0": "0x508d484c7d38f63a9dd5d0f185c94934490afb203eac6a4384c60dc612962b88",
@@ -487,7 +487,7 @@
   },
   {
     "contract": "TokenLocker",
-    "emitter": null,
+    "emitter": "0x0553779B1A993e20b81d8B1a3360d84D305Ce41F",
     "event": "LockCreated",
     "signature": "LockCreated(uint256,address,address,address,address,uint256,uint40,uint40,uint40)",
     "topic0": "0xfd1045bb510e7360e403d44947ad1049e4c2b81dafc5276325bc2a378c50491e",

@@ -1,6 +1,6 @@
 {
-  "status": "not deployed",
-  "note": "MOPSY is not deployed on X Layer mainnet yet: every MOPSY address and block is null until it is. The external addresses are live",
+  "status": "live",
+  "note": "MOPSY V2 on X Layer mainnet since 2026-12-31, copied from mopsy-xlayer's deployments/196.json and 196-token-locker.json. V3 is not deployed: its addresses are null",
   "chain": {
     "name": "X Layer",
     "chainId": 196,
@@ -8,41 +8,48 @@
     "rpc": "https://rpc.xlayer.tech",
     "explorer": "https://www.oklink.com/xlayer"
   },
-  "startBlock": null,
+  "startBlock": 79938932,
   "contracts": {
     "FairLaunchFactory": {
-      "address": null,
-      "deployBlock": null,
+      "address": "0xCb578a03efE1375479D75373a4fd9637dBaBb50B",
+      "deployBlock": 79938944,
+      "codehash": "0x627aad3ca7c2593ecf04b35baf368c35b903bfb3344b0544af80548cb6d040da",
       "abi": "abis/FairLaunchFactory.json"
     },
     "BondingCurve": {
-      "address": null,
-      "deployBlock": null,
+      "address": "0x761e4AE29C894BEfa367026C733e9e91B3EEcdcB",
+      "deployBlock": 79938944,
+      "codehash": "0x51f52919b0750a66cbd41ec99c1c8bc20215512560a8b6a47d49f420ffb66f1d",
       "abi": "abis/BondingCurve.json"
     },
     "FairLaunchHook": {
-      "address": null,
-      "deployBlock": null,
+      "address": "0x3241C0f699de31C4d1537bc9D1d2B57e1b5de0Cc",
+      "deployBlock": 79938941,
+      "codehash": "0x9abe1696115defc3d697a6c7758fb94745b1f02942b6e57e865489b0ddd72341",
       "abi": "abis/FairLaunchHook.json"
     },
     "ProtocolLPLocker": {
-      "address": null,
-      "deployBlock": null,
+      "address": "0xFA58b110363fAE2fc6632c97C2d5878d97BC8d62",
+      "deployBlock": 79938944,
+      "codehash": "0xcb96a028ea13670672e137ad5ed82148426727b6ecc3161353145306caca63dc",
       "abi": "abis/ProtocolLPLocker.json"
     },
     "VestingVault": {
-      "address": null,
-      "deployBlock": null,
+      "address": "0x47Be29D80b28D451cb6ACe3828DF4dB94e9245F6",
+      "deployBlock": 79938944,
+      "codehash": "0x5c3d89d1f7941c754454f94e5dcb3ef932dbdfdbe1dac019b1861cb8019b7414",
       "abi": "abis/VestingVault.json"
     },
     "SocialFeeVault": {
-      "address": null,
-      "deployBlock": null,
+      "address": "0x3A6d7F123B7170Aaf8F716d71D733c821fbA9Ef7",
+      "deployBlock": 79938936,
+      "codehash": "0x6233bc0951cbecd0071cc9dd7df3fb0fef8e4116702d635c1c181b7902729f42",
       "abi": "abis/SocialFeeVault.json"
     },
     "ProtocolFeeVault": {
-      "address": null,
-      "deployBlock": null,
+      "address": "0x814E8170dADE0C76a9D47a31EFFe47687Dc5cE6a",
+      "deployBlock": 79938932,
+      "codehash": "0x63130a7f6c0bf1ba296fe3a5cb997e43dd5183f69ab38025809498835b669699",
       "abi": "abis/ProtocolFeeVault.json"
     },
     "LaunchToken": {
@@ -51,10 +58,11 @@
       "abi": "abis/LaunchToken.json"
     },
     "TokenLocker": {
-      "address": null,
-      "deployBlock": null,
+      "address": "0x0553779B1A993e20b81d8B1a3360d84D305Ce41F",
+      "deployBlock": 79939088,
+      "codehash": "0x72deb14b09d9de5b2c05cfecc784195b7d4c4918d33445c4131275342f692bd6",
       "abi": "abis/TokenLocker.json",
-      "implementation": null,
+      "implementation": "0x52E181b71031eAdB6EB94B0c715b5106Ef4df6F8",
       "note": "Standalone token locks and vesting for any ERC-20. The implementation is created in the same transaction"
     },
     "TokenLock": {
@@ -73,13 +81,16 @@
     "Permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3"
   },
   "roles": {
-    "owner": null,
-    "guardian": null
+    "owner": "0x0DD67ED8b8587354B84062f7FeE2280605c0630B",
+    "guardian": "0xa7Efe2A8CFB9302c8eC7c01F62E44B47e12a7CEc",
+    "treasury": "0xa7Efe2A8CFB9302c8eC7c01F62E44B47e12a7CEc",
+    "lpFeeRecipient": "0x5E7612eCc24Aca2eefB032A30Ed99dead653Dfcd",
+    "lpCollector": "0x90ffde0cBE9Fca343a72BF6756F352A7497684b8"
   },
   "pool": {
     "lpFeePips": 10000,
     "tickSpacing": 200,
-    "hooks": null,
+    "hooks": "0x3241C0f699de31C4d1537bc9D1d2B57e1b5de0Cc",
     "quote": "WOKB"
   },
   "fees": {
@@ -134,10 +145,10 @@
       "decimals": 18
     },
     "shared": {
-      "ProtocolFeeVault": null,
-      "TokenLocker": null
+      "ProtocolFeeVault": "0x814E8170dADE0C76a9D47a31EFFe47687Dc5cE6a",
+      "TokenLocker": "0x0553779B1A993e20b81d8B1a3360d84D305Ce41F"
     },
-    "treasury": null,
+    "treasury": "0xa7Efe2A8CFB9302c8eC7c01F62E44B47e12a7CEc",
     "pool": {
       "lpFeePips": 10000,
       "tickSpacing": 200,

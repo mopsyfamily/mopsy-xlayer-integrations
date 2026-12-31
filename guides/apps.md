@@ -1,7 +1,7 @@
 # Wallets, portfolios and other apps
 
-> **MOPSY is not deployed on X Layer mainnet yet.** [`deployment.json`](../deployment.json) has every address once it is; until
-> then each MOPSY address there is `null`. The Uniswap v4 and WOKB addresses below are live.
+> MOPSY V2 is live on X Layer mainnet (chain 196). FairLaunchFactory: [`0xCb578a03efE1375479D75373a4fd9637dBaBb50B`](https://www.oklink.com/xlayer/address/0xCb578a03efE1375479D75373a4fd9637dBaBb50B).
+> Every address is in [`deployment.json`](../deployment.json).
 
 What an app can show about a MOPSY token or a MOPSY user, and the contract calls behind it. All of it is public, on
 chain, and readable with plain `eth_call`.
@@ -80,5 +80,5 @@ https://mopsy.family/claim and claims them to a wallet of their choice.
 ## History
 
 For trade history, lock history and lists of launches, follow the events in [`events.json`](../events.json). Or run
-[mopsy-indexer](https://github.com/mopsyfamily/mopsy-xlayer-indexer), which keeps them in SQLite behind a small HTTP API.
-[mopsy-sdk](https://github.com/mopsyfamily/mopsy-xlayer-sdk) wraps every read on this page in TypeScript.
+[mopsy-xlayer-indexer](https://github.com/mopsyfamily/mopsy-xlayer-indexer), which keeps them in SQLite behind a small HTTP API.
+[mopsy-xlayer-sdk](https://github.com/mopsyfamily/mopsy-xlayer-sdk) wraps every read on this page in TypeScript.

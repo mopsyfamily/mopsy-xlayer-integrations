@@ -1,7 +1,7 @@
 # Trading bots
 
-> **MOPSY is not deployed on X Layer mainnet yet.** [`deployment.json`](../deployment.json) has every address once it is; until
-> then each MOPSY address there is `null`. The Uniswap v4 and WOKB addresses below are live.
+> MOPSY V2 is live on X Layer mainnet (chain 196). FairLaunchFactory: [`0xCb578a03efE1375479D75373a4fd9637dBaBb50B`](https://www.oklink.com/xlayer/address/0xCb578a03efE1375479D75373a4fd9637dBaBb50B).
+> Every address is in [`deployment.json`](../deployment.json).
 
 How to find MOPSY launches as they happen and trade them safely, on the bonding curve or in the pool. Nothing here
 needs an API key or an off-chain service. Everything is on chain.
@@ -77,7 +77,7 @@ deadlines, too-small outputs, partial fills and paused graduations. A simulation
 
 ## See also
 
-- [mopsy-sdk](https://github.com/mopsyfamily/mopsy-xlayer-sdk): quotes and transaction builders for both venues. Its tests
+- [mopsy-xlayer-sdk](https://github.com/mopsyfamily/mopsy-xlayer-sdk): quotes and transaction builders for both venues. Its tests
   run them against mainnet and an Anvil fork.
 - [`examples/watch-trades.ts`](../examples/watch-trades.ts): every curve trade and pool swap, with `--follow` to keep
   watching.

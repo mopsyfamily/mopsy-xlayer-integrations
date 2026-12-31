@@ -5,7 +5,6 @@ import { createPublicClient, http, type Abi, type Address } from "viem";
 
 const json = (path: string) => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), "utf8"));
 export const deployment = process.env.MOPSY_DEPLOYMENT ? JSON.parse(readFileSync(process.env.MOPSY_DEPLOYMENT, "utf8")) : json("deployment.json");
-if (!deployment.contracts.FairLaunchFactory.address) throw new Error("MOPSY is not deployed on X Layer yet: deployment.json has no addresses");
 const contract = (name: string) => ({ address: deployment.contracts[name].address as Address, abi: json(deployment.contracts[name].abi) as Abi });
 
 export const factory = contract("FairLaunchFactory");
