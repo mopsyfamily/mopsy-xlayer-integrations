@@ -140,7 +140,7 @@ as `[label, url]` pairs, `d` description, `i` image as `[cid, mime, sha256]`, `g
 | Website | https://mopsy.family |
 | Token page | `https://mopsy.family/token/<address>` |
 | X | https://x.com/usemopsy |
-| Telegram | https://t.me/mopsyfamily |
+| Telegram | https://t.me/Usemopsy |
 | GitHub | https://github.com/mopsyfamily |
 
 Logo: the MOPSY ripple mark, white on dark. Files in [`brand/`](../brand):
